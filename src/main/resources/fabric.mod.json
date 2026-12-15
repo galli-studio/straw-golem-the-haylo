@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "strawgolem_haylo",
+	"version": "${version}",
+	"name": "Straw Golem: The Haylo",
+	"description": "Little Straw Golems that harvest, replant, and store your crops. Feed them, upgrade them with Heart Cores and Haylos, and watch your farm come alive.",
+	"authors": [
+		"galli.studio"
+	],
+	"contact": {
+		"homepage": "https://github.com/galli-studio/straw-golem-the-haylo",
+		"sources": "https://github.com/galli-studio/straw-golem-the-haylo",
+		"issues": "https://github.com/galli-studio/straw-golem-the-haylo/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/strawgolem_haylo/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.strawgolem.haylo.StrawGolemHayloMod"
+		],
+		"client": [
+			"dev.strawgolem.haylo.client.StrawGolemHayloClient"
+		]
+	},
+	"mixins": [
+		"strawgolem_haylo.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "${minecraft_dependency}",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

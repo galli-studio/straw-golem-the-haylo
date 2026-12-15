@@ -1,0 +1,27 @@
+{
+	"parent": "strawgolem_haylo:root",
+	"criteria": {
+		"triggered": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"announce_to_chat": true,
+		"description": {
+			"translate": "advancement.strawgolem_haylo.heart_of_metal.description"
+		},
+		"frame": "task",
+		"icon": {
+			"id": "minecraft:iron_ingot"
+		},
+		"show_toast": true,
+		"title": {
+			"translate": "advancement.strawgolem_haylo.heart_of_metal.title"
+		}
+	},
+	"requirements": [
+		[
+			"triggered"
+		]
+	]
+}

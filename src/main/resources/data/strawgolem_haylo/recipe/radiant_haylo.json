@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"key": {
+		"D": "minecraft:diamond",
+		"L": "minecraft:glowstone_dust",
+		"H": "strawgolem_haylo:golden_haylo"
+	},
+	"pattern": [
+		"LDL",
+		"DHD",
+		"LDL"
+	],
+	"result": {
+		"id": "strawgolem_haylo:radiant_haylo"
+	}
+}

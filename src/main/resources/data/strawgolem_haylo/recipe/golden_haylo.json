@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"key": {
+		"G": "minecraft:gold_ingot",
+		"N": "minecraft:gold_nugget",
+		"H": "strawgolem_haylo:straw_haylo"
+	},
+	"pattern": [
+		"NGN",
+		"GHG",
+		"NGN"
+	],
+	"result": {
+		"id": "strawgolem_haylo:golden_haylo"
+	}
+}

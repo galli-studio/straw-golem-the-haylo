@@ -1,0 +1,28 @@
+{
+	"parent": "strawgolem_haylo:root",
+	"criteria": {
+		"triggered": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"announce_to_chat": true,
+		"description": {
+			"translate": "advancement.strawgolem_haylo.strawng_golem.description"
+		},
+		"frame": "challenge",
+		"hidden": true,
+		"icon": {
+			"id": "minecraft:golden_apple"
+		},
+		"show_toast": true,
+		"title": {
+			"translate": "advancement.strawgolem_haylo.strawng_golem.title"
+		}
+	},
+	"requirements": [
+		[
+			"triggered"
+		]
+	]
+}

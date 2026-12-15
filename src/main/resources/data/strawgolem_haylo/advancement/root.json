@@ -1,0 +1,27 @@
+{
+	"criteria": {
+		"triggered": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"announce_to_chat": true,
+		"background": "minecraft:gui/advancements/backgrounds/husbandry",
+		"description": {
+			"translate": "advancement.strawgolem_haylo.root.description"
+		},
+		"frame": "task",
+		"icon": {
+			"id": "minecraft:carved_pumpkin"
+		},
+		"show_toast": true,
+		"title": {
+			"translate": "advancement.strawgolem_haylo.root.title"
+		}
+	},
+	"requirements": [
+		[
+			"triggered"
+		]
+	]
+}
